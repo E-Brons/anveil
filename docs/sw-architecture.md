@@ -148,8 +148,12 @@ anveil/
 │       ├── driver/           # C Driver source for the specific component
 │       └── binding/          # Python source for binding the specific component
 ├── docs/
+│   ├── plans/
+│   │   └─ <yyyy_mm_dd_name>  # one folder per feature plan
 │   ├── vision.md
 │   └── sw-architecture.md
+├── examples/
+│   └── <yyyy_mm_dd_name>/    # one folder per example (used for development)
 └── assets/
     └── brand.png
 ```
