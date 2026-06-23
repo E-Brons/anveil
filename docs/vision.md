@@ -24,7 +24,7 @@ flowchart TD
 
     MG[Mock UI]:::output
     CCDX([CCDX<br>CircuitDesign]):::output
-    HW([Prototype Dev Board<br>Build Schematics]):::output
+    HW([Prototype Dev Board<br>Maker Guide]):::output
     BSP[BSP<br> Board Support Package]:::output
 
     YAML([YAML<br>Product Descriptor]):::interface
