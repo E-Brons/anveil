@@ -1,0 +1,212 @@
+product:
+  name: Steering Wheel Drum Pad
+  slug: steering_wheel_drum_pad
+  version: "0.1"
+  sw_platform: circuitpython
+
+board:
+  id: xiao-nrf52840-sense-plus
+
+mcu:
+  id: nrf52840
+  vendor: nordic
+  arch: cortex-m4
+
+components:
+
+  # --- Buttons ---
+  - name: btn_bt
+    type: button
+    pin: D0
+    pull: up
+    active: low
+    debounce_ms: 20
+
+  - name: btn_tap_0
+    type: button
+    pin: D1
+    pull: up
+    active: low
+    debounce_ms: 20
+
+  - name: btn_tap_1
+    type: button
+    pin: D2
+    pull: up
+    active: low
+    debounce_ms: 20
+
+  - name: btn_tap_2
+    type: button
+    pin: D3
+    pull: up
+    active: low
+    debounce_ms: 20
+
+  - name: btn_tap_3
+    type: button
+    pin: D4
+    pull: up
+    active: low
+    debounce_ms: 20
+
+  # --- External LEDs ---
+  - name: led_bat_green
+    type: simple_led
+    pin: D5
+    active: high
+    color: green
+
+  - name: led_bat_red
+    type: simple_led
+    pin: D6
+    active: high
+    color: red
+
+  - name: led_tap_0
+    type: simple_led
+    pin: D7
+    active: high
+    color: yellow
+
+  - name: led_tap_1
+    type: simple_led
+    pin: D8
+    active: high
+    color: yellow
+
+  - name: led_tap_2
+    type: simple_led
+    pin: D9
+    active: high
+    color: yellow
+
+  - name: led_tap_3
+    type: simple_led
+    pin: D10
+    active: high
+    color: yellow
+
+  - name: led_beat
+    type: simple_led
+    pin: D11
+    active: high
+    color: purple
+
+  # --- On-board RGB (BT status) ---
+  - name: led_bt_r
+    type: simple_led
+    pin: LED_RED
+    active: low
+    color: red
+
+  - name: led_bt_g
+    type: simple_led
+    pin: LED_GREEN
+    active: low
+    color: green
+
+  - name: led_bt_b
+    type: simple_led
+    pin: LED_BLUE
+    active: low
+    color: blue
+
+  # --- Passive PWM Buzzer ---
+  - name: buzzer
+    type: passive_piezo
+    pin: D12
+
+  # --- Battery load enable (must be asserted before ADC read) ---
+  - name: bat_load_en
+    type: gp_output
+    pin: P0.14
+    active: low
+
+  # --- Battery ADC ---
+  - name: battery
+    type: adc_in
+    pin: BATTERY        # P0.31 / AIN7 — on-board battery sense net
+    enable: bat_load_en
+    v_ref: 3.3
+    divider: 2.0
+    v_min: 3.0
+    v_max: 4.2
+
+  # --- On-board QSPI Flash ---
+  - name: flash
+    type: qspi_flash
+    chip: P25Q16H
+    serial:
+      protocol: qspi
+      pins:
+        cs:   P0.25
+        sck:  P0.21
+        sio0: P0.20
+        sio1: P0.24
+        sio2: P0.22
+        sio3: P0.23
+
+  # --- USB connector ---
+  - name: usb
+    type: usb_cdc
+    serial:
+      protocol: usb
+      pins:
+        dp:   USB_D+
+        dm:   USB_D-
+        vbus: VBUS
+
+  # --- On-board reset button ---
+  - name: btn_reset
+    type: reset_button
+    pin: RESET          # P0.18/RESET net
+
+  # --- Battery charger ---
+  - name: charger
+    type: lipo_charger
+    chip: BQ25101
+    pin_hichg: P0.13    # charge-current select: HIGH = 100 mA, LOW = 50 mA
+    pin_chg:   P0.17    # ~CHG status output (active LOW = charging)
+
+  # --- DNP: on-board peripherals present but not used in this phase ---
+  - name: led_charge
+    type: simple_led
+    pin: P0.17          # ~CHG signal from BQ25101 — hardware-driven, no SW control
+    active: low
+    color: red
+    dnp: true
+
+  - name: imu
+    type: imu_6axis
+    chip: LSM6DS3TR-C
+    dnp: true
+    serial:
+      protocol: i2c
+      pins:
+        sda: INTERNAL_I2C_SDA
+        scl: INTERNAL_I2C_SCL
+    pin_int1: 6D_INT1
+
+  - name: microphone
+    type: pdm_microphone
+    chip: MSM261D3526H1CPM
+    dnp: true
+    serial:
+      protocol: pdm
+      pins:
+        clk:  P1.00
+        data: P0.16
+
+  - name: rf_switch
+    type: rf_switch
+    chip: SKY13350
+    dnp: true
+    pins:
+      rfc: ANT          # nRF52840 RF port (H23 ball)
+      rf1: PCB_ANT      # to PCB trace antenna — hardwired, no MCU control pin
+
+  - name: bt_antenna
+    type: pcb_antenna
+    dnp: true
+    pin: PCB_ANT        # RF feed point from RF switch RF1
