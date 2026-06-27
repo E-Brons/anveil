@@ -14,110 +14,182 @@ mcu:
 
 components:
 
-  # --- Buttons ---
+  # --- Buttons (x_pct/y_pct = center of tap zone on product image, 980×388) ---
   - name: btn_bt
     type: button
     pin: D0
     pull: up
     active: low
     debounce_ms: 20
+    x_pct: 18.4
+    y_pct: 50.0
+    w_pct: 13.3
+    h_pct: 33.5
 
-  - name: btn_tap_0
+  - name: btn_1
     type: button
     pin: D1
     pull: up
     active: low
     debounce_ms: 20
+    x_pct: 34.2
+    y_pct: 14.2
+    w_pct: 15.3
+    h_pct: 18.0
 
-  - name: btn_tap_1
+  - name: btn_2
     type: button
     pin: D2
     pull: up
     active: low
     debounce_ms: 20
+    x_pct: 49.5
+    y_pct: 14.2
+    w_pct: 15.3
+    h_pct: 18.0
 
-  - name: btn_tap_2
+  - name: btn_3
     type: button
     pin: D3
     pull: up
     active: low
     debounce_ms: 20
+    x_pct: 34.2
+    y_pct: 85.8
+    w_pct: 15.3
+    h_pct: 18.0
 
-  - name: btn_tap_3
+  - name: btn_4
     type: button
     pin: D4
     pull: up
     active: low
     debounce_ms: 20
+    x_pct: 49.5
+    y_pct: 85.8
+    w_pct: 15.3
+    h_pct: 18.0
 
-  # --- External LEDs ---
+  # --- Battery status LEDs (light pipe, rightmost edge — two LEDs, one physical spot) ---
   - name: led_bat_green
     type: simple_led
     pin: D5
     active: high
     color: green
+    x_pct: 98.2
+    y_pct: 50.1
+    w_pct: 1.6
+    h_pct: 7.5
+    glow_shape: dot
 
   - name: led_bat_red
     type: simple_led
     pin: D6
     active: high
     color: red
+    x_pct: 98.2
+    y_pct: 50.1
+    w_pct: 1.6
+    h_pct: 7.5
+    glow_shape: dot
 
-  - name: led_tap_0
+  # --- Tap button LEDs (small rect indicators, inner edge of each button) ---
+  - name: led_1
     type: simple_led
     pin: D7
     active: high
     color: yellow
+    x_pct: 34.2
+    y_pct: 26.4
+    w_pct: 4.1
+    h_pct: 3.9
+    glow_shape: rect
 
-  - name: led_tap_1
+  - name: led_2
     type: simple_led
     pin: D8
     active: high
     color: yellow
+    x_pct: 49.5
+    y_pct: 26.4
+    w_pct: 4.1
+    h_pct: 3.9
+    glow_shape: rect
 
-  - name: led_tap_2
+  - name: led_3
     type: simple_led
     pin: D9
     active: high
     color: yellow
+    x_pct: 34.2
+    y_pct: 73.6
+    w_pct: 4.1
+    h_pct: 3.9
+    glow_shape: rect
 
-  - name: led_tap_3
+  - name: led_4
     type: simple_led
     pin: D10
     active: high
     color: yellow
+    x_pct: 49.5
+    y_pct: 73.6
+    w_pct: 4.1
+    h_pct: 3.9
+    glow_shape: rect
 
+  # --- Beat LED (heartbeat waveform, right side of device) ---
   - name: led_beat
     type: simple_led
     pin: D11
     active: high
     color: purple
+    x_pct: 73.3
+    y_pct: 47.7
+    w_pct: 22.6
+    h_pct: 22.2
+    glow_shape: heartbeat
 
-  # --- On-board RGB (BT status) ---
+  # --- On-board RGB (BT status ring — ring around BT button, light pipe × 3 colors) ---
   - name: led_bt_r
     type: simple_led
     pin: LED_RED
     active: low
     color: red
+    x_pct: 18.4
+    y_pct: 50.0
+    w_pct: 27.3
+    h_pct: 69.1
+    glow_shape: ring
 
   - name: led_bt_g
     type: simple_led
     pin: LED_GREEN
     active: low
     color: green
+    x_pct: 18.4
+    y_pct: 50.0
+    w_pct: 27.3
+    h_pct: 69.1
+    glow_shape: ring
 
   - name: led_bt_b
     type: simple_led
     pin: LED_BLUE
     active: low
     color: blue
+    x_pct: 18.4
+    y_pct: 50.0
+    w_pct: 27.3
+    h_pct: 69.1
+    glow_shape: ring
 
-  # --- Passive PWM Buzzer ---
+  # --- Passive PWM Buzzer (no visual position — audio only) ---
   - name: buzzer
     type: passive_piezo
     pin: D12
 
-  # --- Battery load enable (must be asserted before ADC read) ---
+  # --- Battery load enable (internal — assert LOW before ADC read, no UI) ---
   - name: bat_load_en
     type: gp_output
     pin: P0.14
