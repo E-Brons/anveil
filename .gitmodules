@@ -1,0 +1,4 @@
+[submodule "examples/2026_06_23_mvp/git-submodule/circuitpython"]
+	path = examples/2026_06_23_mvp/git-submodule/circuitpython
+	url = git@github.com:adafruit/circuitpython.git
+	branch = 10.2.x
