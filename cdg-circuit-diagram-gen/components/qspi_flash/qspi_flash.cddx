@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml"
+           name="qspi_flash" version="1.0" author="Anveil">
+  <terminals>
+    <terminal id="cs"   edge="start" x="0"   y="12"/>
+    <terminal id="sck"              x="0"   y="28"/>
+    <terminal id="sio0"             x="0"   y="44"/>
+    <terminal id="sio1"             x="0"   y="60"/>
+    <terminal id="sio2" edge="end"  x="130" y="12"/>
+    <terminal id="sio3"             x="130" y="28"/>
+    <terminal id="vcc"              x="130" y="44"/>
+    <terminal id="gnd"              x="130" y="60"/>
+  </terminals>
+  <symbol width="130" height="80">
+    <rect x="20" y="5" width="90" height="70"/>
+    <text x="65"  y="3"  anchor="middle">QSPI FLASH</text>
+    <line x1="0"   y1="12" x2="20"  y2="12"/><text x="0"   y="10" anchor="start">CS</text>
+    <line x1="0"   y1="28" x2="20"  y2="28"/><text x="0"   y="26" anchor="start">SCK</text>
+    <line x1="0"   y1="44" x2="20"  y2="44"/><text x="0"   y="42" anchor="start">SIO0</text>
+    <line x1="0"   y1="60" x2="20"  y2="60"/><text x="0"   y="58" anchor="start">SIO1</text>
+    <line x1="110" y1="12" x2="130" y2="12"/><text x="130" y="10" anchor="end">SIO2</text>
+    <line x1="110" y1="28" x2="130" y2="28"/><text x="130" y="26" anchor="end">SIO3</text>
+    <line x1="110" y1="44" x2="130" y2="44"/><text x="130" y="42" anchor="end">VCC</text>
+    <line x1="110" y1="60" x2="130" y2="60"/><text x="130" y="58" anchor="end">GND</text>
+  </symbol>
+</component>

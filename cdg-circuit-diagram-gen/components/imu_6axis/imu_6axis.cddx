@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml"
+           name="imu_6axis" version="1.0" author="Anveil">
+  <terminals>
+    <terminal id="sda"  edge="start" x="0"   y="15"/>
+    <terminal id="scl"              x="0"   y="35"/>
+    <terminal id="int1"             x="0"   y="55"/>
+    <terminal id="vcc"  edge="end"  x="120" y="15"/>
+    <terminal id="gnd"              x="120" y="35"/>
+  </terminals>
+  <symbol width="120" height="70">
+    <rect x="20" y="5" width="80" height="60"/>
+    <text x="60"  y="3"  anchor="middle">IMU 6-AXIS</text>
+    <line x1="0"   y1="15" x2="20"  y2="15"/><text x="3"   y="13" anchor="start">SDA</text>
+    <line x1="0"   y1="35" x2="20"  y2="35"/><text x="3"   y="33" anchor="start">SCL</text>
+    <line x1="0"   y1="55" x2="20"  y2="55"/><text x="3"   y="53" anchor="start">INT1</text>
+    <line x1="100" y1="15" x2="120" y2="15"/><text x="117" y="13" anchor="end">VCC</text>
+    <line x1="100" y1="35" x2="120" y2="35"/><text x="117" y="33" anchor="end">GND</text>
+  </symbol>
+</component>

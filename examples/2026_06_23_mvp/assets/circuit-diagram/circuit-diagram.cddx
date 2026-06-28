@@ -1,0 +1,339 @@
+<?xml version='1.0' encoding='utf-8'?>
+<circuit xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/document" version="1.1" product-name="Steering Wheel Drum Pad" product-version="0.1">
+  <canvas width="1600" height="1000" />
+  <component-library base="./components" />
+  <components>
+    <instance id="xiao" type="board" model="xiao-nrf52840-sense-plus" x="900" y="50" dnp="false">
+      <label>XIAO nRF52840 Sense+</label>
+    </instance>
+    <instance id="btn_bt" type="button" x="30" y="30" dnp="false">
+      <label>btn_bt</label>
+      <terminals>
+        <terminal id="pin_a" x="30" y="45" />
+        <terminal id="pin_b" x="110" y="45" />
+      </terminals>
+    </instance>
+    <instance id="btn_tap_0" type="button" x="30" y="70" dnp="false">
+      <label>btn_tap_0</label>
+      <terminals>
+        <terminal id="pin_a" x="30" y="85" />
+        <terminal id="pin_b" x="110" y="85" />
+      </terminals>
+    </instance>
+    <instance id="btn_tap_1" type="button" x="30" y="110" dnp="false">
+      <label>btn_tap_1</label>
+      <terminals>
+        <terminal id="pin_a" x="30" y="125" />
+        <terminal id="pin_b" x="110" y="125" />
+      </terminals>
+    </instance>
+    <instance id="btn_tap_2" type="button" x="30" y="150" dnp="false">
+      <label>btn_tap_2</label>
+      <terminals>
+        <terminal id="pin_a" x="30" y="165" />
+        <terminal id="pin_b" x="110" y="165" />
+      </terminals>
+    </instance>
+    <instance id="btn_tap_3" type="button" x="30" y="190" dnp="false">
+      <label>btn_tap_3</label>
+      <terminals>
+        <terminal id="pin_a" x="30" y="205" />
+        <terminal id="pin_b" x="110" y="205" />
+      </terminals>
+    </instance>
+    <instance id="led_bat_green" type="simple_led" x="30" y="250" dnp="false">
+      <label>led_bat_green</label>
+      <terminals>
+        <terminal id="anode" x="30" y="265" />
+        <terminal id="cathode" x="110" y="265" />
+      </terminals>
+    </instance>
+    <instance id="led_bat_red" type="simple_led" x="30" y="290" dnp="false">
+      <label>led_bat_red</label>
+      <terminals>
+        <terminal id="anode" x="30" y="305" />
+        <terminal id="cathode" x="110" y="305" />
+      </terminals>
+    </instance>
+    <instance id="led_tap_0" type="simple_led" x="30" y="330" dnp="false">
+      <label>led_tap_0</label>
+      <terminals>
+        <terminal id="anode" x="30" y="345" />
+        <terminal id="cathode" x="110" y="345" />
+      </terminals>
+    </instance>
+    <instance id="led_tap_1" type="simple_led" x="30" y="370" dnp="false">
+      <label>led_tap_1</label>
+      <terminals>
+        <terminal id="anode" x="30" y="385" />
+        <terminal id="cathode" x="110" y="385" />
+      </terminals>
+    </instance>
+    <instance id="led_tap_2" type="simple_led" x="30" y="410" dnp="false">
+      <label>led_tap_2</label>
+      <terminals>
+        <terminal id="anode" x="30" y="425" />
+        <terminal id="cathode" x="110" y="425" />
+      </terminals>
+    </instance>
+    <instance id="led_tap_3" type="simple_led" x="30" y="450" dnp="false">
+      <label>led_tap_3</label>
+      <terminals>
+        <terminal id="anode" x="30" y="465" />
+        <terminal id="cathode" x="110" y="465" />
+      </terminals>
+    </instance>
+    <instance id="led_beat" type="simple_led" x="30" y="490" dnp="false">
+      <label>led_beat</label>
+      <terminals>
+        <terminal id="anode" x="30" y="505" />
+        <terminal id="cathode" x="110" y="505" />
+      </terminals>
+    </instance>
+    <instance id="led_bt_r" type="simple_led" x="30" y="530" dnp="false">
+      <label>led_bt_r</label>
+      <terminals>
+        <terminal id="anode" x="30" y="545" />
+        <terminal id="cathode" x="110" y="545" />
+      </terminals>
+    </instance>
+    <instance id="led_bt_g" type="simple_led" x="30" y="570" dnp="false">
+      <label>led_bt_g</label>
+      <terminals>
+        <terminal id="anode" x="30" y="585" />
+        <terminal id="cathode" x="110" y="585" />
+      </terminals>
+    </instance>
+    <instance id="led_bt_b" type="simple_led" x="30" y="610" dnp="false">
+      <label>led_bt_b</label>
+      <terminals>
+        <terminal id="anode" x="30" y="625" />
+        <terminal id="cathode" x="110" y="625" />
+      </terminals>
+    </instance>
+    <instance id="buzzer" type="passive_piezo" x="30" y="670" dnp="false">
+      <label>buzzer</label>
+      <terminals>
+        <terminal id="positive" x="30" y="685" />
+        <terminal id="negative" x="110" y="685" />
+      </terminals>
+    </instance>
+    <instance id="bat_load_en" type="gp_output" x="30" y="730" dnp="false">
+      <label>bat_load_en</label>
+      <terminals>
+        <terminal id="pin" x="30" y="745" />
+      </terminals>
+    </instance>
+    <instance id="battery" type="adc_in" x="30" y="790" dnp="false">
+      <label>battery</label>
+      <terminals>
+        <terminal id="ain" x="30" y="820" />
+        <terminal id="gnd" x="80" y="850" />
+        <terminal id="enable" x="80" y="790" />
+      </terminals>
+    </instance>
+    <instance id="flash" type="qspi_flash" x="30" y="850" dnp="false">
+      <label>flash</label>
+      <terminals>
+        <terminal id="cs" x="30" y="862" />
+        <terminal id="sck" x="30" y="878" />
+        <terminal id="sio0" x="30" y="894" />
+        <terminal id="sio1" x="30" y="910" />
+        <terminal id="sio2" x="160" y="862" />
+        <terminal id="sio3" x="160" y="878" />
+        <terminal id="vcc" x="160" y="894" />
+        <terminal id="gnd" x="160" y="910" />
+      </terminals>
+    </instance>
+    <instance id="usb" type="usb_cdc" x="30" y="910" dnp="false">
+      <label>usb</label>
+      <terminals>
+        <terminal id="dp" x="30" y="925" />
+        <terminal id="dm" x="30" y="945" />
+        <terminal id="vbus" x="120" y="925" />
+        <terminal id="gnd" x="120" y="945" />
+      </terminals>
+    </instance>
+    <instance id="btn_reset" type="reset_button" x="130" y="50" dnp="false">
+      <label>btn_reset</label>
+      <terminals>
+        <terminal id="pin" x="130" y="65" />
+        <terminal id="gnd" x="210" y="65" />
+      </terminals>
+    </instance>
+    <instance id="charger" type="lipo_charger" x="130" y="110" dnp="false">
+      <label>charger</label>
+      <terminals>
+        <terminal id="hichg" x="130" y="130" />
+        <terminal id="chg" x="130" y="155" />
+        <terminal id="vbat" x="250" y="130" />
+        <terminal id="gnd" x="250" y="155" />
+      </terminals>
+    </instance>
+    <instance id="led_charge" type="simple_led" x="130" y="170" dnp="true">
+      <label>led_charge [DNP]</label>
+      <terminals>
+        <terminal id="anode" x="130" y="185" />
+        <terminal id="cathode" x="210" y="185" />
+      </terminals>
+    </instance>
+    <instance id="imu" type="imu_6axis" x="130" y="210" dnp="true">
+      <label>imu [DNP]</label>
+      <terminals>
+        <terminal id="sda" x="130" y="225" />
+        <terminal id="scl" x="130" y="245" />
+        <terminal id="int1" x="130" y="265" />
+        <terminal id="vcc" x="250" y="225" />
+        <terminal id="gnd" x="250" y="245" />
+      </terminals>
+    </instance>
+    <instance id="microphone" type="pdm_microphone" x="130" y="250" dnp="true">
+      <label>microphone [DNP]</label>
+      <terminals>
+        <terminal id="clk" x="130" y="265" />
+        <terminal id="data" x="130" y="285" />
+        <terminal id="vcc" x="230" y="265" />
+        <terminal id="gnd" x="230" y="285" />
+      </terminals>
+    </instance>
+    <instance id="rf_switch" type="rf_switch" x="130" y="290" dnp="true">
+      <label>rf_switch [DNP]</label>
+      <terminals>
+        <terminal id="rfc" x="130" y="310" />
+        <terminal id="rf1" x="230" y="310" />
+      </terminals>
+    </instance>
+    <instance id="bt_antenna" type="pcb_antenna" x="130" y="330" dnp="true">
+      <label>bt_antenna [DNP]</label>
+      <terminals>
+        <terminal id="feed" x="130" y="345" />
+      </terminals>
+    </instance>
+  </components>
+  <nets>
+    <net id="net_btn_bt_pin_a">
+      <pin component="btn_bt" terminal="pin_a" />
+      <pin component="xiao" pad="D0" />
+    </net>
+    <net id="net_btn_tap_0_pin_a">
+      <pin component="btn_tap_0" terminal="pin_a" />
+      <pin component="xiao" pad="D1" />
+    </net>
+    <net id="net_btn_tap_1_pin_a">
+      <pin component="btn_tap_1" terminal="pin_a" />
+      <pin component="xiao" pad="D2" />
+    </net>
+    <net id="net_btn_tap_2_pin_a">
+      <pin component="btn_tap_2" terminal="pin_a" />
+      <pin component="xiao" pad="D3" />
+    </net>
+    <net id="net_btn_tap_3_pin_a">
+      <pin component="btn_tap_3" terminal="pin_a" />
+      <pin component="xiao" pad="D4" />
+    </net>
+    <net id="net_led_bat_green_anode">
+      <pin component="led_bat_green" terminal="anode" />
+      <pin component="xiao" pad="D5" />
+    </net>
+    <net id="net_led_bat_red_anode">
+      <pin component="led_bat_red" terminal="anode" />
+      <pin component="xiao" pad="D6" />
+    </net>
+    <net id="net_led_tap_0_anode">
+      <pin component="led_tap_0" terminal="anode" />
+      <pin component="xiao" pad="D7" />
+    </net>
+    <net id="net_led_tap_1_anode">
+      <pin component="led_tap_1" terminal="anode" />
+      <pin component="xiao" pad="D8" />
+    </net>
+    <net id="net_led_tap_2_anode">
+      <pin component="led_tap_2" terminal="anode" />
+      <pin component="xiao" pad="D9" />
+    </net>
+    <net id="net_led_tap_3_anode">
+      <pin component="led_tap_3" terminal="anode" />
+      <pin component="xiao" pad="D10" />
+    </net>
+    <net id="net_led_beat_anode">
+      <pin component="led_beat" terminal="anode" />
+      <pin component="xiao" pad="D11" />
+    </net>
+    <net id="net_led_bt_r_anode">
+      <pin component="led_bt_r" terminal="anode" />
+      <pin component="xiao" pad="LED_RED" />
+    </net>
+    <net id="net_led_bt_g_anode">
+      <pin component="led_bt_g" terminal="anode" />
+      <pin component="xiao" pad="LED_GREEN" />
+    </net>
+    <net id="net_led_bt_b_anode">
+      <pin component="led_bt_b" terminal="anode" />
+      <pin component="xiao" pad="LED_BLUE" />
+    </net>
+    <net id="net_buzzer_positive">
+      <pin component="buzzer" terminal="positive" />
+      <pin component="xiao" pad="D12" />
+    </net>
+    <net id="net_bat_load_en_pin">
+      <pin component="bat_load_en" terminal="pin" />
+      <pin component="xiao" pad="P0.14" />
+    </net>
+    <net id="net_battery_ain">
+      <pin component="battery" terminal="ain" />
+      <pin component="xiao" pad="BATTERY" />
+    </net>
+    <net id="net_battery_enable_ctrl" style="dashed">
+      <pin component="battery" terminal="enable" />
+      <pin component="bat_load_en" terminal="pin" />
+    </net>
+    <net id="net_flash_cs">
+      <pin component="flash" terminal="cs" />
+      <pin component="xiao" pad="P0.25" />
+    </net>
+    <net id="net_flash_sck">
+      <pin component="flash" terminal="sck" />
+      <pin component="xiao" pad="P0.21" />
+    </net>
+    <net id="net_flash_sio0">
+      <pin component="flash" terminal="sio0" />
+      <pin component="xiao" pad="P0.20" />
+    </net>
+    <net id="net_flash_sio1">
+      <pin component="flash" terminal="sio1" />
+      <pin component="xiao" pad="P0.24" />
+    </net>
+    <net id="net_flash_sio2">
+      <pin component="flash" terminal="sio2" />
+      <pin component="xiao" pad="P0.22" />
+    </net>
+    <net id="net_flash_sio3">
+      <pin component="flash" terminal="sio3" />
+      <pin component="xiao" pad="P0.23" />
+    </net>
+    <net id="net_usb_dp">
+      <pin component="usb" terminal="dp" />
+      <pin component="xiao" pad="USB_D+" />
+    </net>
+    <net id="net_usb_dm">
+      <pin component="usb" terminal="dm" />
+      <pin component="xiao" pad="USB_D-" />
+    </net>
+    <net id="net_usb_vbus">
+      <pin component="usb" terminal="vbus" />
+      <pin component="xiao" pad="VBUS" />
+    </net>
+    <net id="net_btn_reset_pin">
+      <pin component="btn_reset" terminal="pin" />
+      <pin component="xiao" pad="RESET" />
+    </net>
+    <net id="net_charger_hichg">
+      <pin component="charger" terminal="hichg" />
+      <pin component="xiao" pad="P0.13" />
+    </net>
+    <net id="net_charger_chg">
+      <pin component="charger" terminal="chg" />
+      <pin component="xiao" pad="P0.17" />
+    </net>
+  </nets>
+</circuit>

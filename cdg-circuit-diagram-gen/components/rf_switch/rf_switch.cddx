@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml"
+           name="rf_switch" version="1.0" author="Anveil">
+  <terminals>
+    <terminal id="rfc" edge="start" x="0"   y="20"/>
+    <terminal id="rf1" edge="end"   x="100" y="20"/>
+  </terminals>
+  <symbol width="100" height="40">
+    <line x1="0"  y1="20" x2="20" y2="20"/>
+    <rect x="20" y="5" width="60" height="30"/>
+    <text x="50"  y="3"  anchor="middle">RF SW</text>
+    <!-- switch arc inside -->
+    <line x1="30" y1="28" x2="55" y2="12"/>
+    <circle cx="30" cy="28" r="3"/>
+    <circle cx="68" cy="20" r="3"/>
+    <line x1="80" y1="20" x2="100" y2="20"/>
+  </symbol>
+</component>

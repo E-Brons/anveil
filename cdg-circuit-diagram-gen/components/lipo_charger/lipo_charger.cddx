@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml"
+           name="lipo_charger" version="1.0" author="Anveil">
+  <terminals>
+    <terminal id="hichg" edge="start" x="0"   y="20"/>
+    <terminal id="chg"               x="0"   y="45"/>
+    <terminal id="vbat"  edge="end"  x="120" y="20"/>
+    <terminal id="gnd"               x="120" y="45"/>
+  </terminals>
+  <symbol width="120" height="60">
+    <rect x="20" y="5" width="80" height="50"/>
+    <text x="60"  y="3"  anchor="middle">LIPO CHG</text>
+    <line x1="0"   y1="20" x2="20"  y2="20"/><text x="3"   y="18" anchor="start">HICHG</text>
+    <line x1="0"   y1="45" x2="20"  y2="45"/><text x="3"   y="43" anchor="start">CHG</text>
+    <line x1="100" y1="20" x2="120" y2="20"/><text x="117" y="18" anchor="end">VBAT</text>
+    <line x1="100" y1="45" x2="120" y2="45"/><text x="117" y="43" anchor="end">GND</text>
+  </symbol>
+</component>

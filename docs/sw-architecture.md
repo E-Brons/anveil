@@ -37,14 +37,12 @@ flowchart LR
     YAML([Product Descriptor<br/><b>YAML]):::file
     subgraph CDG[<b>Circuit Design Generator]
       style CDG     fill:#F2FAFF,stroke:#1E3A8A,stroke-width:2px,color:#0F172A
-      GEN[Mock Application Generator<br/><b><i>Python]:::python
+      GEN[Circuit Design Generator<br/><b><i>Python]:::python
       GEN --o WIG[Components Library]:::cddx
     end
     CD["Circuit Diagram<br/><i><b>CDDX"]:::cddx
-    PDF["Prototype Dev-Board<br>Maker Guide<br/><i><b>PDF"]:::file
 
     YAML --> CDG --> CD -.-> |Prepare Production Files| USR
-    CDG --> PDF -.-> |Assemble Prototype| USR
 
     classDef file     fill:#F1F5F9,stroke:#475569,stroke-width:2px,color:#1E293B
     classDef python   fill:#FFD43B,stroke:#3776AB,stroke-width:3px,color:#3776AB
@@ -129,9 +127,8 @@ anveil/
 │   ├── frontend/             # Flutter
 │   ├── agents/               # Agents scripts, skills, etc.
 │   └── backend/              # Python
-├── cdg-circuit-diagram-gen/  # Code to generate the Circuit Diagram and Maker Guide
+├── cdg-circuit-diagram-gen/  # Code to generate the Circuit Diagram
 │   ├── source/               # Python source to generate Circuit Diagram from yaml-descriptor and components
-│   ├── mg-pdf-gen/           # Python source to generate Maker Guide PDF from Circuit Diagram
 │   ├── boards/               # Boards Library
 │   └── components/           # Components Library
 │     └── gizmo/              # any gizmo (e.g. button, led, sensor)

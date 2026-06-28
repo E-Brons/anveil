@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml"
+           name="usb_cdc" version="1.0" author="Anveil">
+  <terminals>
+    <terminal id="dp"   edge="start" x="0"  y="15"/>
+    <terminal id="dm"               x="0"  y="35"/>
+    <terminal id="vbus" edge="end"  x="90" y="15"/>
+    <terminal id="gnd"              x="90" y="35"/>
+  </terminals>
+  <symbol width="90" height="55">
+    <rect x="15" y="5" width="60" height="45"/>
+    <text x="45"  y="3"  anchor="middle">USB CDC</text>
+    <line x1="0"  y1="15" x2="15" y2="15"/><text x="3"  y="13" anchor="start">D+</text>
+    <line x1="0"  y1="35" x2="15" y2="35"/><text x="3"  y="33" anchor="start">D-</text>
+    <line x1="75" y1="15" x2="90" y2="15"/><text x="87" y="13" anchor="end">VBUS</text>
+    <line x1="75" y1="35" x2="90" y2="35"/><text x="87" y="33" anchor="end">GND</text>
+  </symbol>
+</component>
