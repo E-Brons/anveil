@@ -1,3 +1,9 @@
+[submodule "git-submodule/circuit-diagram"]
+	path = git-submodule/circuit-diagram
+	url = git@github.com:circuitdiagram/circuitdiagram.git
+[submodule "git-submodule/circuit-diagram-components"]
+	path = git-submodule/circuit-diagram-components
+	url = git@github.com:circuitdiagram/components.git
 [submodule "examples/2026_06_23_mvp/git-submodule/circuitpython"]
 	path = examples/2026_06_23_mvp/git-submodule/circuitpython
 	url = git@github.com:adafruit/circuitpython.git
