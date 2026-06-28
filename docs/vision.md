@@ -24,7 +24,7 @@ flowchart TD
 
     MG[Mock UI]:::output
     CCDX([CCDX<br>CircuitDesign]):::output
-    HW([Prototype Dev Board<br>Maker Guide]):::output
+    HW([DIY Build Guide]):::output
     BSP[BSP<br> Board Support Package]:::output
 
     YAML([YAML<br>Product Descriptor]):::interface
@@ -57,7 +57,7 @@ flowchart TD
 The user brings the **Product Idea and Design** (Top-Bottom)
 The toolset helps generating:
 - Circuit Diagram
-- Dev-Board Build Schematics
+- DIY Build Guide
 - BSP (Board support SW layer)
 - Mock UI Application
 
@@ -144,7 +144,7 @@ flowchart TD
     CD[CircuitDesign]:::asset
     YAML([YAML<br>Product Descriptor]):::interface
     CCDX([CCDX<br>CircuitDesign]):::output
-    HW([Prototype Dev Board<br>Build Schematics]):::output
+    HW([DIY Build Guide]):::output
 
     CD          --> |Components| CCDX
     YAML        --> |Generated| CCDX --> |Generated| HW
@@ -225,7 +225,7 @@ Most components mock cleanly. Real-time fidelity is an honest, accepted trade-of
 flowchart TD
 
     CP[CircuitPython]:::asset
-    HW([Prototype Dev Board<br>Build Schematics]):::output
+    HW([DIY Build Guide]):::output
     BSP[BSP<br> Board Support Package]:::output
     YAML([YAML<br>Product Descriptor]):::interface
     PI[Python Interface]:::interface
@@ -255,7 +255,7 @@ flowchart TD
 
     APP[<b>User</b><br>Python Application]:::input
     PI[Python Interface]:::interface
-    HW([Prototype Dev Board<br>Build Schematics]):::output
+    HW([DIY Build Guide]):::output
     BSP[BSP<br> Board Support Package]:::output
     MG[Mock UI]:::output
 

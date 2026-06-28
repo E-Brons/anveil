@@ -50,6 +50,29 @@ flowchart LR
 
 ```
 
+### DIG - DIY Instructions Generator
+
+```mermaid
+flowchart LR
+
+    USR((user))
+    YAML([Product Descriptor<br/><b>YAML]):::file
+    subgraph DIG[<b>DIY Instructions Generator]
+      style DIG     fill:#F2FAFF,stroke:#1E3A8A,stroke-width:2px,color:#0F172A
+      GEN[DIY Instructions Generator<br/><b><i>Python]:::python
+      GEN --o WIG[Components Library]:::file
+    end
+    GUIDE["Prototype Dev-Board<br/>DIY Build Guide<br/><i><b>HTML + SVG"]:::html
+
+    YAML --> DIG --> GUIDE -.-> |Assemble Prototype| USR
+
+    classDef file     fill:#F1F5F9,stroke:#475569,stroke-width:2px,color:#1E293B
+    classDef python   fill:#FFD43B,stroke:#3776AB,stroke-width:3px,color:#3776AB
+    classDef cddx     fill:#FFFFCC,stroke:#01579B,stroke-width:2px,color:#01579B
+    classDef html     fill:#FFF3E0,stroke:#E65100,stroke-width:2px,color:#BF360C
+
+```
+
 ### MAG - Mock Application Generator
 
 ```mermaid
@@ -111,6 +134,7 @@ flowchart LR
 | **PDT** - Design Tool UI | Flutter / Dart | Cross-platform, custom rendering, modern look |
 | **CDG** - Embedded interpreter | CircuitPython | Python on nRF52840, UF2 bootloader deploy |
 | **CDG** - Circuit schematic | CDDX (circuit-diagram.org) | Open format, component library, viewer available |
+| **DIG** - DIY Guide | HTML + inline SVG (stdlib) | Visual step-by-step build guide; vector diagrams; opens in any browser; print-to-PDF capable |
 | **MAG** - Mock UI | Flutter / Dart | Same framework as design tool |
 | **MAG** - Mock ↔ Python bridge | WebSocket (FastAPI) | Bidirectional, real-time hardware event simulation |
 | **MAG** - Python host runtime | FastAPI + asyncio | Async-native, WebSocket built-in, lightweight |
@@ -131,6 +155,10 @@ anveil/
 │   ├── source/               # Python source to generate Circuit Diagram from yaml-descriptor and components
 │   ├── boards/               # Boards Library
 │   └── components/           # Components Library
+│     └── gizmo/              # any gizmo (e.g. button, led, sensor)
+├── dig-diy-instructions-gen/ # Code to generate the visual DIY Build Guide
+│   ├── source/               # Python source: product.yaml -> HTML+SVG assembly guide
+│   └── components/           # Per-component assembly notes / SVG glyphs
 │     └── gizmo/              # any gizmo (e.g. button, led, sensor)
 ├── mag-mock-app-gen/         # Code to generate the mock app
 │   ├── source/               # Python source to generate a mock application from yaml-descriptor and components
