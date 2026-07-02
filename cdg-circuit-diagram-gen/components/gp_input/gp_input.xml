@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="gp_input" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="239cd203-44f6-5e26-8527-80c2c789de78" />
+    <meta name="minsize" value="30" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="pin" start="_End" end="_End" edge="End" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <line start="_End-15x" end="_End" />
+      <rect location="_End-45x-8y" width="30" height="16" />
+      <line start="_End-45x" end="_End-35x-6y" />
+      <line start="_End-45x" end="_End-35x+6y" />
+      <text x="_End-30" y="_Start-18" align="CentreCentre" value="GPI" />
+    </group>
+  </render>
+</component>

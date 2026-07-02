@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  XIAO nRF52840 Sense+ board component.
+  Left edge (x=_Start): 17 pads, y offsets -640..+640 in steps of 80.
+  Right edge (x=_End):  20 pads, y offsets -760..+760 in steps of 80.
+  Designed for sz=240 in the circuit document.
+-->
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="xiao-nrf52840-sense-plus" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="ea0af8ca-58f8-531f-b486-9b1d51182ad1" />
+    <meta name="minsize" value="200" />
+  </declaration>
+  <connections>
+    <group>
+      <!-- Left edge pads (y offsets centered at 0, step=80) -->
+      <connection name="D0"      start="_Start-640y" end="_Start-640y" edge="none" />
+      <connection name="D1"      start="_Start-560y" end="_Start-560y" edge="none" />
+      <connection name="D2"      start="_Start-480y" end="_Start-480y" edge="none" />
+      <connection name="D3"      start="_Start-400y" end="_Start-400y" edge="none" />
+      <connection name="D4"      start="_Start-320y" end="_Start-320y" edge="none" />
+      <connection name="D5"      start="_Start-240y" end="_Start-240y" edge="none" />
+      <connection name="D6"      start="_Start-160y" end="_Start-160y" edge="none" />
+      <connection name="D7"      start="_Start-80y"  end="_Start-80y"  edge="none" />
+      <connection name="D8"      start="_Start"      end="_Start"      edge="Start" />
+      <connection name="D9"      start="_Start+80y"  end="_Start+80y"  edge="none" />
+      <connection name="D10"     start="_Start+160y" end="_Start+160y" edge="none" />
+      <connection name="D11"     start="_Start+240y" end="_Start+240y" edge="none" />
+      <connection name="D12"     start="_Start+320y" end="_Start+320y" edge="none" />
+      <connection name="LED_RED"   start="_Start+400y" end="_Start+400y" edge="none" />
+      <connection name="LED_GREEN" start="_Start+480y" end="_Start+480y" edge="none" />
+      <connection name="LED_BLUE"  start="_Start+560y" end="_Start+560y" edge="none" />
+      <connection name="BATTERY"   start="_Start+640y" end="_Start+640y" edge="none" />
+      <!-- Right edge pads (y offsets centered at 0, step=80) -->
+      <connection name="RESET"           start="_End-760y" end="_End-760y" edge="none" />
+      <connection name="P0.13"           start="_End-680y" end="_End-680y" edge="none" />
+      <connection name="P0.14"           start="_End-600y" end="_End-600y" edge="none" />
+      <connection name="P0.17"           start="_End-520y" end="_End-520y" edge="none" />
+      <connection name="USB_D+"          start="_End-440y" end="_End-440y" edge="none" />
+      <connection name="USB_D-"          start="_End-360y" end="_End-360y" edge="none" />
+      <connection name="VBUS"            start="_End-280y" end="_End-280y" edge="none" />
+      <connection name="P0.20"           start="_End-200y" end="_End-200y" edge="none" />
+      <connection name="P0.21"           start="_End-120y" end="_End-120y" edge="none" />
+      <connection name="P0.22"           start="_End-40y"  end="_End-40y"  edge="none" />
+      <connection name="P0.23"           start="_End+40y"  end="_End+40y"  edge="none" />
+      <connection name="P0.24"           start="_End+120y" end="_End+120y" edge="none" />
+      <connection name="P0.25"           start="_End+200y" end="_End+200y" edge="none" />
+      <connection name="INTERNAL_I2C_SDA" start="_End+280y" end="_End+280y" edge="none" />
+      <connection name="INTERNAL_I2C_SCL" start="_End+360y" end="_End+360y" edge="none" />
+      <connection name="6D_INT1"         start="_End+440y" end="_End+440y" edge="none" />
+      <connection name="P1.00"           start="_End+520y" end="_End+520y" edge="none" />
+      <connection name="P0.16"           start="_End+600y" end="_End+600y" edge="none" />
+      <connection name="ANT"             start="_End+680y" end="_End+680y" edge="End" />
+      <connection name="PCB_ANT"         start="_End+760y" end="_End+760y" edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- board outline -->
+      <rect location="_Start-770y" width="240" height="1540" />
+      <!-- board label -->
+      <text x="_Middle" y="_Start-10" align="CentreCentre" value="XIAO nRF52840" />
+      <!-- left pad stubs -->
+      <line start="_Start-30x-640y" end="_Start-640y" />
+      <line start="_Start-30x-560y" end="_Start-560y" />
+      <line start="_Start-30x-480y" end="_Start-480y" />
+      <line start="_Start-30x-400y" end="_Start-400y" />
+      <line start="_Start-30x-320y" end="_Start-320y" />
+      <line start="_Start-30x-240y" end="_Start-240y" />
+      <line start="_Start-30x-160y" end="_Start-160y" />
+      <line start="_Start-30x-80y"  end="_Start-80y" />
+      <line start="_Start-30x"      end="_Start" />
+      <line start="_Start-30x+80y"  end="_Start+80y" />
+      <line start="_Start-30x+160y" end="_Start+160y" />
+      <line start="_Start-30x+240y" end="_Start+240y" />
+      <line start="_Start-30x+320y" end="_Start+320y" />
+      <line start="_Start-30x+400y" end="_Start+400y" />
+      <line start="_Start-30x+480y" end="_Start+480y" />
+      <line start="_Start-30x+560y" end="_Start+560y" />
+      <line start="_Start-30x+640y" end="_Start+640y" />
+      <!-- right pad stubs -->
+      <line start="_End-760y" end="_End+30x-760y" />
+      <line start="_End-680y" end="_End+30x-680y" />
+      <line start="_End-600y" end="_End+30x-600y" />
+      <line start="_End-520y" end="_End+30x-520y" />
+      <line start="_End-440y" end="_End+30x-440y" />
+      <line start="_End-360y" end="_End+30x-360y" />
+      <line start="_End-280y" end="_End+30x-280y" />
+      <line start="_End-200y" end="_End+30x-200y" />
+      <line start="_End-120y" end="_End+30x-120y" />
+      <line start="_End-40y"  end="_End+30x-40y" />
+      <line start="_End+40y"  end="_End+30x+40y" />
+      <line start="_End+120y" end="_End+30x+120y" />
+      <line start="_End+200y" end="_End+30x+200y" />
+      <line start="_End+280y" end="_End+30x+280y" />
+      <line start="_End+360y" end="_End+30x+360y" />
+      <line start="_End+440y" end="_End+30x+440y" />
+      <line start="_End+520y" end="_End+30x+520y" />
+      <line start="_End+600y" end="_End+30x+600y" />
+      <line start="_End+680y" end="_End+30x+680y" />
+      <line start="_End+760y" end="_End+30x+760y" />
+      <!-- left pad labels -->
+      <text x="_Start-32" y="_Start-640" align="CentreRight" value="D0" />
+      <text x="_Start-32" y="_Start-560" align="CentreRight" value="D1" />
+      <text x="_Start-32" y="_Start-480" align="CentreRight" value="D2" />
+      <text x="_Start-32" y="_Start-400" align="CentreRight" value="D3" />
+      <text x="_Start-32" y="_Start-320" align="CentreRight" value="D4" />
+      <text x="_Start-32" y="_Start-240" align="CentreRight" value="D5" />
+      <text x="_Start-32" y="_Start-160" align="CentreRight" value="D6" />
+      <text x="_Start-32" y="_Start-80"  align="CentreRight" value="D7" />
+      <text x="_Start-32" y="_Start"     align="CentreRight" value="D8" />
+      <text x="_Start-32" y="_Start+80"  align="CentreRight" value="D9" />
+      <text x="_Start-32" y="_Start+160" align="CentreRight" value="D10" />
+      <text x="_Start-32" y="_Start+240" align="CentreRight" value="D11" />
+      <text x="_Start-32" y="_Start+320" align="CentreRight" value="D12" />
+      <text x="_Start-32" y="_Start+400" align="CentreRight" value="LED_R" />
+      <text x="_Start-32" y="_Start+480" align="CentreRight" value="LED_G" />
+      <text x="_Start-32" y="_Start+560" align="CentreRight" value="LED_B" />
+      <text x="_Start-32" y="_Start+640" align="CentreRight" value="BAT" />
+      <!-- right pad labels -->
+      <text x="_End+32" y="_Start-760" align="CentreLeft" value="RESET" />
+      <text x="_End+32" y="_Start-680" align="CentreLeft" value="P0.13" />
+      <text x="_End+32" y="_Start-600" align="CentreLeft" value="P0.14" />
+      <text x="_End+32" y="_Start-520" align="CentreLeft" value="P0.17" />
+      <text x="_End+32" y="_Start-440" align="CentreLeft" value="USB D+" />
+      <text x="_End+32" y="_Start-360" align="CentreLeft" value="USB D-" />
+      <text x="_End+32" y="_Start-280" align="CentreLeft" value="VBUS" />
+      <text x="_End+32" y="_Start-200" align="CentreLeft" value="P0.20" />
+      <text x="_End+32" y="_Start-120" align="CentreLeft" value="P0.21" />
+      <text x="_End+32" y="_Start-40"  align="CentreLeft" value="P0.22" />
+      <text x="_End+32" y="_Start+40"  align="CentreLeft" value="P0.23" />
+      <text x="_End+32" y="_Start+120" align="CentreLeft" value="P0.24" />
+      <text x="_End+32" y="_Start+200" align="CentreLeft" value="P0.25" />
+      <text x="_End+32" y="_Start+280" align="CentreLeft" value="I2C SDA" />
+      <text x="_End+32" y="_Start+360" align="CentreLeft" value="I2C SCL" />
+      <text x="_End+32" y="_Start+440" align="CentreLeft" value="6D INT1" />
+      <text x="_End+32" y="_Start+520" align="CentreLeft" value="P1.00" />
+      <text x="_End+32" y="_Start+600" align="CentreLeft" value="P0.16" />
+      <text x="_End+32" y="_Start+680" align="CentreLeft" value="ANT" />
+      <text x="_End+32" y="_Start+760" align="CentreLeft" value="PCB ANT" />
+    </group>
+  </render>
+</component>

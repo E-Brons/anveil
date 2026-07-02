@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="qspi_flash" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="faaa3f3a-d49c-5016-8271-6e9a6ff1dc96" />
+    <meta name="minsize" value="80" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="cs"   start="_Start-28y" end="_Start-28y" edge="Start" />
+      <connection name="sck"  start="_Start-12y" end="_Start-12y" edge="none" />
+      <connection name="sio0" start="_Start+4y"  end="_Start+4y"  edge="none" />
+      <connection name="sio1" start="_Start+20y" end="_Start+20y" edge="none" />
+      <connection name="sio2" start="_End-28y"   end="_End-28y"   edge="End" />
+      <connection name="sio3" start="_End-12y"   end="_End-12y"   edge="none" />
+      <connection name="vcc"  start="_End+4y"    end="_End+4y"    edge="none" />
+      <connection name="gnd"  start="_End+20y"   end="_End+20y"   edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- body -->
+      <rect location="_Start+15x-36y" width="60" height="72" />
+      <!-- left stubs -->
+      <line start="_Start-28y" end="_Start+15x-28y" />
+      <line start="_Start-12y" end="_Start+15x-12y" />
+      <line start="_Start+4y"  end="_Start+15x+4y" />
+      <line start="_Start+20y" end="_Start+15x+20y" />
+      <!-- right stubs -->
+      <line start="_End-15x-28y" end="_End-28y" />
+      <line start="_End-15x-12y" end="_End-12y" />
+      <line start="_End-15x+4y"  end="_End+4y" />
+      <line start="_End-15x+20y" end="_End+20y" />
+      <!-- labels -->
+      <text x="_Middle"    y="_Start-41" align="CentreCentre" value="QSPI FLASH" />
+      <text x="_Start+22" y="_Start-28" align="CentreCentre" value="CS" />
+      <text x="_Start+22" y="_Start-12" align="CentreCentre" value="SCK" />
+      <text x="_Start+22" y="_Start+4"  align="CentreCentre" value="SIO0" />
+      <text x="_Start+22" y="_Start+20" align="CentreCentre" value="SIO1" />
+      <text x="_End-22"   y="_Start-28" align="CentreCentre" value="SIO2" />
+      <text x="_End-22"   y="_Start-12" align="CentreCentre" value="SIO3" />
+      <text x="_End-22"   y="_Start+4"  align="CentreCentre" value="VCC" />
+      <text x="_End-22"   y="_Start+20" align="CentreCentre" value="GND" />
+    </group>
+  </render>
+</component>

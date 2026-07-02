@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="lipo_charger" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="1b45d114-672e-5557-a1ff-c301507f54be" />
+    <meta name="minsize" value="60" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="hichg" start="_Start-10y"  end="_Start-10y"  edge="Start" />
+      <connection name="chg"   start="_Start+15y"  end="_Start+15y"  edge="none" />
+      <connection name="vbat"  start="_End-10y"    end="_End-10y"    edge="End" />
+      <connection name="gnd"   start="_End+15y"    end="_End+15y"    edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- body -->
+      <rect location="_Start+15x-28y" width="50" height="56" />
+      <!-- left stubs -->
+      <line start="_Start-10y" end="_Start+15x-10y" />
+      <line start="_Start+15y" end="_Start+15x+15y" />
+      <!-- right stubs -->
+      <line start="_End-15x-10y" end="_End-10y" />
+      <line start="_End-15x+15y" end="_End+15y" />
+      <!-- labels -->
+      <text x="_Middle"    y="_Start-33" align="CentreCentre" value="LIPO CHG" />
+      <text x="_Start+22" y="_Start-10" align="CentreCentre" value="HICHG" />
+      <text x="_Start+22" y="_Start+15" align="CentreCentre" value="CHG" />
+      <text x="_End-22"   y="_Start-10" align="CentreCentre" value="VBAT" />
+      <text x="_End-22"   y="_Start+15" align="CentreCentre" value="GND" />
+    </group>
+  </render>
+</component>

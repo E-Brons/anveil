@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="simple_led" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="32ab4530-5425-5bc9-aa01-4aa155864e61" />
+    <meta name="minsize" value="40" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="anode"   start="_Start"       end="_Middle-12x" edge="Start" />
+      <connection name="cathode" start="_Middle+12x"  end="_End"        edge="End" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- leads -->
+      <line start="_Start" end="_Middle-12x" />
+      <line start="_Middle+12x" end="_End" />
+      <!-- diode triangle (anode base left, apex right) -->
+      <line start="_Middle-12x-8y" end="_Middle-12x+8y" />
+      <line start="_Middle-12x-8y" end="_Middle" />
+      <line start="_Middle-12x+8y" end="_Middle" />
+      <!-- cathode bar -->
+      <line start="_Middle-10y" end="_Middle+10y" />
+      <!-- emission arrows -->
+      <line start="_Middle-6x-12y" end="_Middle-1x-20y" />
+      <line start="_Middle-10x-12y" end="_Middle-5x-20y" />
+      <text x="_Middle" y="_Start-24" align="CentreCentre" value="LED" />
+    </group>
+  </render>
+</component>

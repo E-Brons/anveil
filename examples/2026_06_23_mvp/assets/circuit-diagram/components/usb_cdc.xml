@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="usb_cdc" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="798a3668-0ddb-544d-9cc1-325da5e87fec" />
+    <meta name="minsize" value="60" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="dp"   start="_Start-13y" end="_Start-13y" edge="Start" />
+      <connection name="dm"   start="_Start+7y"  end="_Start+7y"  edge="none" />
+      <connection name="vbus" start="_End-13y"   end="_End-13y"   edge="End" />
+      <connection name="gnd"  start="_End+7y"    end="_End+7y"    edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- body -->
+      <rect location="_Start+15x-22y" width="50" height="42" />
+      <!-- left stubs -->
+      <line start="_Start-13y" end="_Start+15x-13y" />
+      <line start="_Start+7y"  end="_Start+15x+7y" />
+      <!-- right stubs -->
+      <line start="_End-15x-13y" end="_End-13y" />
+      <line start="_End-15x+7y"  end="_End+7y" />
+      <!-- labels -->
+      <text x="_Middle"    y="_Start-27" align="CentreCentre" value="USB CDC" />
+      <text x="_Start+22" y="_Start-13" align="CentreCentre" value="D+" />
+      <text x="_Start+22" y="_Start+7"  align="CentreCentre" value="D-" />
+      <text x="_End-22"   y="_Start-13" align="CentreCentre" value="VBUS" />
+      <text x="_End-22"   y="_Start+7"  align="CentreCentre" value="GND" />
+    </group>
+  </render>
+</component>

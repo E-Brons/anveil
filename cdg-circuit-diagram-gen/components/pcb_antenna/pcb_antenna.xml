@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="pcb_antenna" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="3d7c33ce-ad09-5832-8443-484eab28876b" />
+    <meta name="minsize" value="40" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="feed" start="_Start" end="_Start" edge="Start" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <line start="_Start" end="_Start+10x" />
+      <!-- antenna mast -->
+      <line start="_Start+10x-20y" end="_Start+10x+5y" />
+      <!-- antenna arms -->
+      <line start="_Start+10x-20y" end="_Start+20x-30y" />
+      <line start="_Start+10x-20y" end="_Start" />
+      <line start="_Start+10x-12y" end="_Start+18x-20y" />
+      <line start="_Start+10x-12y" end="_Start+2x-20y" />
+      <text x="_Start+20" y="_Start-32" align="CentreCentre" value="ANT" />
+    </group>
+  </render>
+</component>

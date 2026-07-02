@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="pdm_microphone" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="a98f2dd3-063e-5c40-8d9d-2fe44aac4b3d" />
+    <meta name="minsize" value="60" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="clk"  start="_Start-13y" end="_Start-13y" edge="Start" />
+      <connection name="data" start="_Start+7y"  end="_Start+7y"  edge="none" />
+      <connection name="vcc"  start="_End-13y"   end="_End-13y"   edge="End" />
+      <connection name="gnd"  start="_End+7y"    end="_End+7y"    edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- body -->
+      <rect location="_Start+15x-22y" width="50" height="42" />
+      <!-- left stubs -->
+      <line start="_Start-13y" end="_Start+15x-13y" />
+      <line start="_Start+7y"  end="_Start+15x+7y" />
+      <!-- right stubs -->
+      <line start="_End-15x-13y" end="_End-13y" />
+      <line start="_End-15x+7y"  end="_End+7y" />
+      <!-- labels -->
+      <text x="_Middle"    y="_Start-27" align="CentreCentre" value="PDM MIC" />
+      <text x="_Start+22" y="_Start-13" align="CentreCentre" value="CLK" />
+      <text x="_Start+22" y="_Start+7"  align="CentreCentre" value="DATA" />
+      <text x="_End-22"   y="_Start-13" align="CentreCentre" value="VCC" />
+      <text x="_End-22"   y="_Start+7"  align="CentreCentre" value="GND" />
+    </group>
+  </render>
+</component>

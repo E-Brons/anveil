@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="power_vcc" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="bb2c3d4e-5f6a-789b-cdef-012345678901" />
+    <meta name="minsize" value="15" />
+  </declaration>
+  <connections>
+    <group>
+      <!-- pwr at _End (bottom of vertical symbol) — component is placed above the terminal -->
+      <connection name="pwr" start="_End" end="_End" edge="End" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- stub line from terminal upward -->
+      <line start="_End" end="_End-12y" />
+      <!-- horizontal bar (VCC flag) -->
+      <line start="_End-16x-12y" end="_End+16x-12y" />
+      <!-- label -->
+      <text x="_End" y="_End-22" align="CentreCentre" value="3V3" />
+    </group>
+  </render>
+</component>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component version="1.2" xmlns="http://schemas.circuit-diagram.org/circuitDiagramDocument/2012/component/xml">
+  <declaration>
+    <meta name="name"    value="imu_6axis" />
+    <meta name="author"  value="Anveil" />
+    <meta name="guid"    value="61309d8c-98c0-5431-91c2-b6aed3c2bb06" />
+    <meta name="minsize" value="60" />
+  </declaration>
+  <connections>
+    <group>
+      <connection name="sda"  start="_Start-20y" end="_Start-20y" edge="Start" />
+      <connection name="scl"  start="_Start"     end="_Start"     edge="none" />
+      <connection name="int1" start="_Start+20y" end="_Start+20y" edge="none" />
+      <connection name="vcc"  start="_End-20y"   end="_End-20y"   edge="End" />
+      <connection name="gnd"  start="_End"       end="_End"       edge="none" />
+    </group>
+  </connections>
+  <render>
+    <group>
+      <!-- body -->
+      <rect location="_Start+15x-30y" width="50" height="60" />
+      <!-- left stubs -->
+      <line start="_Start-20y" end="_Start+15x-20y" />
+      <line start="_Start"     end="_Start+15x" />
+      <line start="_Start+20y" end="_Start+15x+20y" />
+      <!-- right stubs -->
+      <line start="_End-15x-20y" end="_End-20y" />
+      <line start="_End-15x"     end="_End" />
+      <!-- labels -->
+      <text x="_Middle"    y="_Start-35" align="CentreCentre" value="IMU 6-AXIS" />
+      <text x="_Start+22" y="_Start-20" align="CentreCentre" value="SDA" />
+      <text x="_Start+22" y="_Start"    align="CentreCentre" value="SCL" />
+      <text x="_Start+22" y="_Start+20" align="CentreCentre" value="INT1" />
+      <text x="_End-22"   y="_Start-20" align="CentreCentre" value="VCC" />
+      <text x="_End-22"   y="_Start"    align="CentreCentre" value="GND" />
+    </group>
+  </render>
+</component>
